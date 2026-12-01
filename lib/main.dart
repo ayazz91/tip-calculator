@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pet_project/colorTheme/colors.dart';
 import 'package:pet_project/pages/home_page.dart';
 import 'package:pet_project/pages/splash_page.dart';
 
@@ -14,7 +15,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        scaffoldBackgroundColor: Colors.white,
+        scaffoldBackgroundColor: surfaceColor,
       ),
       home: const SplashPage(),
       routes: {
